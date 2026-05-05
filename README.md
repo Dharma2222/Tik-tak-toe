@@ -2,9 +2,7 @@
 </p>
 
 </p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 
 ## 🎮 *Tic-Tac-Toe (C++)*
@@ -19,10 +17,7 @@ A simple and interactive Tic-Tac-Toe game built in C++, featuring:
 
 This project demonstrates fundamental programming concepts such as loops, conditions, game logic, decision-making, and basic AI.
 
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 
 ## 📸 *Game Preview (Console Output)*
@@ -39,10 +34,7 @@ Text
 
 Choose (1-4):
                            
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 
 ## 📁 *Project Structure*
@@ -54,10 +46,7 @@ Choose (1-4):
 | output.txt | Saved console output preview |
 | README.md | Project documentation |
 
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 
 
@@ -71,10 +60,7 @@ g++ tictactoe.cpp -o tictactoe.exe -static-libstdc++ -static-libgcc
 
 
 
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 ## 🚀 *Features*
 
@@ -90,10 +76,7 @@ g++ tictactoe.cpp -o tictactoe.exe -static-libstdc++ -static-libgcc
 
 
 
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 ## 👨‍💻 *Author*
 
@@ -101,10 +84,7 @@ g++ tictactoe.cpp -o tictactoe.exe -static-libstdc++ -static-libgcc
 ## *Software Developer | C++,Python*
 
 
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%" />
-</p>
+
 
 ## 🌐 *Connect with Me*
 <p align="center">
